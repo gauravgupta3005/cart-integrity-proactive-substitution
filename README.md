@@ -122,4 +122,6 @@ and to practice failure-aware backend design.
 
 ---
 
+> Built as a learning prototype with iterative AI-assisted development.
+
 **Open to feedback from folks working in quick commerce and product engineering.**
